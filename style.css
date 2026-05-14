@@ -1,3 +1,4 @@
+/* container styles */
 .container {
     background-image: url("assets/pepper.png"); /* Set the background image */
     background-repeat: repeat; /* Repeat the image to fill the container */
@@ -10,12 +11,37 @@
     border-image: url("https://file.garden/ZZ2PUl9MPilKgIvB/collection/borders/wq0kei.png") 8 fill round;
       
 }
-
-
-.image1 {
--webkit-mask-image: url(https://i.ibb.co/KhqQW5x/73696-B1-E-A0-D7-4529-B2-D2-FB27-F0-D5-B437.png);
--webkit-mask-size: 150%; 
--webkit-mask-repeat: no-repeat; 
--webkit-mask-position: center;   
-    
+.container2 {
+   background-color:black;
+   display: flex;
+   justify-content: flex-end;
+   align-items: center;
+   border-width: 7px;
+   border-style: solid;
+   padding: 20px;
+   margin: 20px;
+      
 }
+/* image transformations */
+.image1 {
+    mask-image: url(https://i.ibb.co/KhqQW5x/73696-B1-E-A0-D7-4529-B2-D2-FB27-F0-D5-B437.png);
+    -webkit-mask-image: url(https://i.ibb.co/KhqQW5x/73696-B1-E-A0-D7-4529-B2-D2-FB27-F0-D5-B437.png);
+    mask-size: 150%;
+    -webkit-mask-size: 150%;
+    mask-repeat: no-repeat;
+    -webkit-mask-repeat: no-repeat;
+    mask-position: center;
+    -webkit-mask-position: center;
+}
+
+.image2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    margin: 5px;
+   filter: blur(20px) hue-rotate(90deg) drop-shadow(0 0 10px rgba(255, 0, 0, 0.5));
+}
+
+/* smartphone scaling */
