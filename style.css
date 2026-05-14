@@ -34,14 +34,24 @@
     -webkit-mask-position: center;
 }
 
+.flexbox1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: stretch;
+    padding: 10px;
+    margin: 5px;
+}
 .image2 {
     display: flex;
     flex-direction: column;
+    image-size: 150%;
     justify-content: center;
     align-items: center;
     padding: 10px;
     margin: 5px;
    filter: blur(20px) hue-rotate(90deg) drop-shadow(0 0 10px rgba(255, 0, 0, 0.5));
+width: 200px;
+height: 1500px;
 }
-
 /* smartphone scaling */
