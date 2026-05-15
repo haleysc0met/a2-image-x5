@@ -85,8 +85,19 @@ height: 1500px;
 }
 
 .image4 {
-    width: 200px;
-    height: 200px;
-    
+    image-rendering: pixelated;
+    width: 500px;
+    height: 500px;
+    animation: spin 4s linear infinite;
+    filter: drop-shadow(0 0 10px rgba(255, 0, 0, 0.5)) drop-shadow(0 0 10px rgba(0, 255, 0, 0.5)) drop-shadow(0 0 10px rgba(0, 0, 255, 0.5)) invert(100%) sepia(100%) hue-rotate(180deg) brightness(150%) saturate(200%) contrast(150%) blur(5px);
+}
+/* ! keyframes */
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
 }
 /* smartphone scaling */
