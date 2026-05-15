@@ -91,6 +91,22 @@ height: 1500px;
     animation: spin 4s linear infinite;
     filter: drop-shadow(0 0 10px rgba(255, 0, 0, 0.5)) drop-shadow(0 0 10px rgba(0, 255, 0, 0.5)) drop-shadow(0 0 10px rgba(0, 0, 255, 0.5)) invert(100%) sepia(100%) hue-rotate(180deg) brightness(150%) saturate(200%) contrast(150%) blur(5px);
 }
+
+/* *jumpscare */
+.jumpscare {
+    filter:  drop-shadow(0 0 20px red) grayscale(100%) blur(5px) invert(100%);
+    position: fixed; /* Locks it relative to the screen viewport */
+}
+#random-image {
+    position: fixed; /* Locks it relative to the screen viewport */
+  top: 0;
+  left: 0;
+  width: 100vw;    /* 100% of the viewport width */
+  height: 100vh;   /* 100% of the viewport height */
+  object-fit: cover; /* Stretches/crops the image to fill perfectly without distortion */
+  display: none;   /* Hidden by default */
+  z-index: 99999;  /* Sits on top of absolutely everything else */
+}
 /* ! keyframes */
 @keyframes spin {
     from {
