@@ -50,6 +50,10 @@
     background-color: black;
     animation: slideIn 2s ease-in-out 0.5s infinite alternate forwards;
 }
+.header {
+    background-color: rgba(48, 255, 68, 0.8);
+}
+
 /* image transformations */
 .image1 {
     /* this image has a layer mask */
@@ -102,6 +106,19 @@
     animation: shake 0.5s infinite; /* Apply the shake animation */
      z-index: 99999;  /* Sits on top of absolutely everything else */
 }
+
+/*  * text id */
+#text-container {
+    background-color: rgba(159, 253, 166, 0.8);
+}
+
+/* *header id */
+#main-header {
+    font-size: 100px;
+    font-family: 'pixel-italic', sans-serif;
+    text-align: center;
+}
+/* *pepper image for jumpscare */
 #random-image {
     position: fixed; /* Locks it relative to the screen viewport */
   top: 0;
@@ -125,15 +142,7 @@
     border-radius: 10px;
 } */
 
-#text-container {
-    background-color: rgba(159, 253, 166, 0.8);
-}
 
-#main-header {
-    font-size: 100px;
-    font-family: 'pixel-italic', sans-serif;
-    text-align: center;
-}
 /* ! keyframes */
 @keyframes spin {
     from {
