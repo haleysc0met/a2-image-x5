@@ -112,6 +112,28 @@
   display: none;   /* Hidden by default */
   z-index: 99999;  /* Sits on top of absolutely everything else */
 }
+/* #img1text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: rgb(0, 0, 0);
+    font-size: 24px;
+    text-align: center;
+    padding: 10px;
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 10px;
+} */
+
+#text-container {
+    background-color: rgba(159, 253, 166, 0.8);
+}
+
+#main-header {
+    font-size: 100px;
+    font-family: 'pixel-italic', sans-serif;
+    text-align: center;
+}
 /* ! keyframes */
 @keyframes spin {
     from {
@@ -136,4 +158,22 @@
   90% { transform: translate(1px, 2px) rotate(0deg); }
   100% { transform: translate(1px, -2px) rotate(-1deg); }
 }
+
+/* !fonts */
+@font-face {                  
+font-family: 'pixel-italic';
+src: url(https://humantooth.neocities.org/fonts/CHNOPixelCodePro-Italic.woff) format('woff');
+font-weight: normal;
+font-style: normal;
+} 
 /* smartphone scaling */
+@media screen and (max-width: 768px) {
+    .container, .container2, .container3, .container4 {
+        flex-direction: column;
+        align-items: center;
+    }
+    .image1, .image2, .image3, .image4 {
+        width: 100%;
+        height: auto;
+    }
+}
