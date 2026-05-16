@@ -3,6 +3,7 @@
     background-image: url("assets/pepper.png"); /* Set the background image */
     background-repeat: repeat; /* Repeat the image to fill the container */
     display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
     height: 100vh; /* Full viewport height */
@@ -115,7 +116,10 @@
     /* background-color: rgba(48, 255, 68, 0.8); */
 }
 
-
+.img1text {
+    font-family: 'DPSDbeyond', sans-serif;
+    font-size: 30px;
+}
 
 /* *jumpscare */
 .jumpscare {
