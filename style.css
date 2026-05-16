@@ -211,6 +211,9 @@ font-style: normal;
     }
 }
 
+#img3-5 {
+    rotate: 65deg;
+}
 @font-face {                  
 font-family: 'DPSDbeyond';
 src: url(https://humantooth.neocities.org/fonts/DPSDbeyond.woff) format('woff');
