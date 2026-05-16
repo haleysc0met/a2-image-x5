@@ -54,7 +54,7 @@
     background-color: rgba(48, 255, 68, 0.8);
 }
 .text-container {
-    background-color: rgba(48, 255, 68, 0.8);
+    background-color: rgba(0, 255, 94, 0.8);
     padding: 20px;
     margin: 20px;
     text-align: start;
@@ -109,7 +109,8 @@
     font-family: 'DPSDbeyond', sans-serif;
     text-align: center;
     color: white;
-    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    text-shadow: 2px 2px 4px rgba(237, 19, 19, 0.5), 4px 4px 8px rgba(19, 237, 19, 0.5), 2px 2px 4px rgba(19, 19, 237, 0.5);
+    /* background-color: rgba(48, 255, 68, 0.8); */
 }
 
 
