@@ -81,7 +81,6 @@
     /* used flex to organize images in div and stretched them */
     display: flex;
     flex-direction: column;
-    image-size: 150%;
     justify-content: center;
     align-items: center;
     padding: 10px;
@@ -163,8 +162,7 @@
     text-shadow: 2px 2px 4px rgba(237, 19, 19, 0.5), 4px 4px 8px rgba(19, 237, 19, 0.5), 2px 2px 4px rgba(19, 19, 237, 0.5);    
 }
 
-#jumpscare-text {
-    text-color: black; 
+#jumpscare-text { 
     text-shadow: 2px 2px 4px rgba(29, 20, 65, 0.5), 4px 4px 8px rgba(255, 17, 156, 0.5), 2px 2px 4px rgba(19, 19, 237, 0.5);
 }
 /* ! keyframes */
