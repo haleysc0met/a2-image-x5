@@ -53,6 +53,12 @@
 .header {
     background-color: rgba(48, 255, 68, 0.8);
 }
+.text-container {
+    background-color: rgba(48, 255, 68, 0.8);
+    padding: 20px;
+    margin: 20px;
+    text-align: start;
+}
 
 /* image transformations */
 .image1 {
@@ -98,6 +104,15 @@
     animation: spin 4s linear infinite;
     filter: drop-shadow(0 0 10px rgba(255, 0, 0, 0.5)) drop-shadow(0 0 10px rgba(0, 255, 0, 0.5)) drop-shadow(0 0 10px rgba(0, 0, 255, 0.5)) invert(100%) sepia(100%) hue-rotate(180deg) brightness(150%) saturate(200%) contrast(150%) blur(5px);
 }
+.quote {
+    font-size: 30px;
+    font-family: 'DPSDbeyond', sans-serif;
+    text-align: center;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+
 
 /* *jumpscare */
 .jumpscare {
@@ -107,11 +122,14 @@
      z-index: 99999;  /* Sits on top of absolutely everything else */
 }
 
+/* ! ids */
 /*  * text id */
 #text-container {
     background-color: rgba(159, 253, 166, 0.8);
+    font-family: 'DPSDbeyond', sans-serif;
+    font-size: 30px;
+     text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
 }
-
 /* *header id */
 #main-header {
     font-size: 100px;
@@ -129,18 +147,6 @@
   display: none;   /* Hidden by default */
   z-index: 99999;  /* Sits on top of absolutely everything else */
 }
-/* #img1text {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    color: rgb(0, 0, 0);
-    font-size: 24px;
-    text-align: center;
-    padding: 10px;
-    background-color: rgba(0, 0, 0, 0.5);
-    border-radius: 10px;
-} */
 
 
 /* ! keyframes */
@@ -186,3 +192,10 @@ font-style: normal;
         height: auto;
     }
 }
+
+@font-face {                  
+font-family: 'DPSDbeyond';
+src: url(https://humantooth.neocities.org/fonts/DPSDbeyond.woff) format('woff');
+font-weight: normal;
+font-style: normal;
+} 

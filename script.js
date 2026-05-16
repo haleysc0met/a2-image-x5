@@ -19,4 +19,4 @@ function showRandomImage() {
 }
 
 // Trigger the function exactly every 5000 milliseconds (5 seconds)
-setInterval(showRandomImage, 100);
+setInterval(showRandomImage, 10000);
